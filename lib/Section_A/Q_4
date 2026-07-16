@@ -1,0 +1,11 @@
+Question: How do async, await, and Future work together in Dart to prevent this availability
+check from freezing the search results screen? Describe how you would use try-catch to handle
+both the slow response and the 'no copies available' error case, and explain what the screen
+should show the student while the check is running.
+
+Answer :
+
+Async, await and Future are used for time-consuming operation and it works to synchronize the processes so the app
+would not crash or freeze. So when used in our app, when students searches the book, it will run the operations
+asynchronously which would allow the app to remain responsive and using try-catch block we can check the status and
+if the status as we defined in the try and catch is unable then it will show exception ad will try again.

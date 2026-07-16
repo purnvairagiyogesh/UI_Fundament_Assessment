@@ -1,0 +1,11 @@
+Question: How would you design a Dart class to represent this library book? Explain the role of
+the constructor, describe how you would create and work with multiple book objects, and explain
+how Dart's type system prevents bugs such as accidentally storing the book ID as a String.
+
+Answer :
+
+I would create a book class that contains all the required values or properties like bookId, title, list of author
+and borrowingFees with using the constructor. i would use constructor to initialise the values of the member or
+properties of the book class. So as a class provides reusable structure, we can manage thousands of book records.
+When one variable is defined as integer then Dart only allows integer value to be stored. It works same with all
+data types.

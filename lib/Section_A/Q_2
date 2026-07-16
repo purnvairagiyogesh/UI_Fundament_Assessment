@@ -1,0 +1,9 @@
+Question: Explain the role of the build() method in a Flutter widget and describe what happens
+in the widget tree when the genre filter changes. Why does Flutter call build() again rather than
+selectively updating only the cards that match the genre?
+
+Answer :
+
+The boild() method is resposible to create or describe the widgets in the Flutter.
+Because whenever the state or input data of a widget changes, Flutter calls build() again.
+It returns the widget tree that is used to create or update the UI everytime the chagnes occur.

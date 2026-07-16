@@ -1,0 +1,12 @@
+Question: Which Flutter layout widgets would you use to structure this card so it adapts neatly
+to both phone and tablet screen widths? Explain how Expanded, Flexible, or MediaQuery can
+eliminate the text cutoff on small screens and the floating button on large screens without using
+fixed pixel dimensions.
+
+Answer :
+
+I would use multiple layout widget to display the data. I would use combination of widgets like Column, Row, Container
+Expanded, Flexible if necessary and Mediaquery.
+Using Expanded for detail it takes all the remaining space after the cover widget(card, flexible, table, etc).
+Flexible is used when they only need to take the necessary space(the space they need).
+Mediaquery is used to provide the screen dimension so that the app can adapt to mobile and tablet screen size.

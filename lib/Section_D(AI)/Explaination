@@ -1,0 +1,5 @@
+After testing the AI-generated code, i noticed that after returning all books, the user was left on the
+same screen with no clear way to continue. I improved the application by adding a conditional navigation
+button that changes from "Return All Books" to "Go to Home Screen" when the issued book list becomes empty.
+and when all books are returened, it just showed the message on the center of the screen, so i used the
+FlutterToast to display a sort message that "All books returned successfully!". It provides better User Experience.

@@ -1,0 +1,11 @@
+Question: What case would you make for choosing Flutter over React Native and fully native
+development for this library app? Compare Flutter's single-codebase rendering model to React
+Native's JavaScript bridge and to maintaining two separate native apps, and explain which
+trade-offs are most relevant for a single developer delivering across both platforms
+simultaneously
+
+Answer :
+
+For the library management app, Flutter would be storng and better choice because the university has only one
+moblie developer and he has to complete this app in just 4 months which runs in android and IOS both. It reduces
+developments time.

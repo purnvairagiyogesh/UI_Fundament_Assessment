@@ -1,0 +1,13 @@
+Question: Would you use a StatelessWidget or StatefulWidget for this book issue screen? Justify
+your choice clearly, and explain the exact mechanism by which calling setState() causes Flutter
+to re-draw the updated available copies count while keeping the rest of the screen intact.
+
+Answer :
+
+In Book issue screen, i would use stateful widget because the number of issued copy of the book would change
+when the user remains same so when the state or the input data changes would occur in our app when the app is
+running we have to use stateful widget to get the updated data.
+
+When the setState() method is used, It causes Flutter to rebuild the frame or update the frame and call the build()
+again because of the updated data and build() method runs again the updated data will be overridden and other data
+would remain same.
